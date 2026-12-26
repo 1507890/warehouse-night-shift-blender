@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.3",
+  "Category": "Games",
+  "Description": "Medium platformer: run, jump, collect 5 coins, reach goal.",
+  "Modules": [
+    {
+      "Name": "Platformer",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
